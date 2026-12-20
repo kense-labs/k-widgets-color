@@ -1,7 +1,7 @@
 namespace widgets_color;
 
 import std;
-import .internal.core;
+import .internal.widgets_color_core;
 
 struct ColorPicker {
     disabled:    bool = false,
@@ -35,8 +35,8 @@ fn pick_color(p: ColorPicker&, r: i64, g: i64, b: i64, a: i64) -> ColorResult {
     if !p.allow_alpha && a != 255 {
         return ColorResult { ok: false, rc: 3, .. };
     }
-    let hex = core::pack_rgb(r, g, b);
-    let lum = core::luma_255(r, g, b);
+    let hex = widgets_color_core::pack_rgb(r, g, b);
+    let lum = widgets_color_core::luma_255(r, g, b);
     p.rgb_hex = hex;
     p.alpha = a;
     return ColorResult { ok: true, rc: 0, rgb_hex: hex, luma: lum };
