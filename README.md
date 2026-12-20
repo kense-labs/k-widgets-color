@@ -1,6 +1,6 @@
 # k-widgets-color
 
-K1230 · 颜色选择器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1230 · 颜色选择器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 RGBA 颜色选择器与十六进制编码器，校验通道范围 [0,255] 与禁用态并计算感知亮度与 0xRRGGBB 打包值。
 
@@ -11,7 +11,7 @@ RGBA 颜色选择器与十六进制编码器，校验通道范围 [0,255] 与禁
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_color;`：
 
 ```sh
-k add kense-labs/k-widgets-color --version "^0.1.0"
+k add kense-labs/k-widgets-color --version "^0.1.1"
 k lock
 k audit
 ```
