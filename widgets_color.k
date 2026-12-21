@@ -17,7 +17,7 @@ struct ColorResult {
     luma:    i64  = 0,
 }
 
-fn color_diagnostic(rc: i64) -> const u8[:] {
+inline fn color_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "picker_disabled"; }
     if rc == 2 { return "channel_out_of_range"; }
@@ -25,7 +25,7 @@ fn color_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn pick_color(p: ColorPicker&, r: i64, g: i64, b: i64, a: i64) -> ColorResult {
+inline fn pick_color(p: ColorPicker&, r: i64, g: i64, b: i64, a: i64) -> ColorResult {
     if p.disabled {
         return ColorResult { ok: false, rc: 1, .. };
     }
